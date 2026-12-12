@@ -3,7 +3,7 @@ insert into produtos (nome, categoria, preco, preco_m, preco_g, descricao) value
   ('Steak Cheddar',               'Baguettes', null, 24.99, 43.99, 'Baguette, steak de frango empanado, cheddar, salada e molhos à sua escolha.'),
   ('Burguer Cheddar Bacon',       'Baguettes', null, 30.99, 49.99, 'Baguette, hambúrguer de fraldinha, cheddar, bacon, salada e molhos à sua escolha.'),
   ('Burguer Queijo Prato Bacon',  'Baguettes', null, 30.99, 49.99, 'Baguette, hambúrguer de fraldinha, queijo prato, bacon, salada e molhos à sua escolha.'),
-  ('Frango com Creamcheese',      'Baguettes', null, 24.99, 43.99, 'Baguette, frango desfiado, creamcheese, salada e molhos à sua escolha.'),
+  ('Frango com Creamcheese',      'Baguettes', null, 24.99, 49.99, 'Baguette, frango desfiado, creamcheese, salada e molhos à sua escolha.'),
   ('Peito de Peru com Mussarela', 'Baguettes', null, 24.99, 43.99, 'Baguette, peito de peru, mussarela, salada e molhos à sua escolha.'),
   ('Pernil com Catupiry',         'Baguettes', null, 24.99, 43.99, 'Baguette, pernil, catupiry, salada e molhos à sua escolha.'),
   ('Monte seu Subhero',           'Monte seu Subhero', null, 24.99, 34.99, 'Pão: francês, integral ou parmesão. Carne: hambúrguer de fraldinha, steak, frango, peito de peru ou pernil. Queijo (1 incluso): prato, cheddar, catupiry, creamcheese, mussarela ou requeijão. Escreva suas escolhas na observação.'),
