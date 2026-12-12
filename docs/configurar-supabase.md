@@ -66,7 +66,7 @@ Em **Project Settings → API**, copie a **Project URL** e a chave **anon public
 - **No GitHub (projeto de produção):** no repositório, abra **Settings → Secrets and variables → Actions → New repository secret** e crie:
   - `VITE_SUPABASE_URL`
   - `VITE_SUPABASE_ANON_KEY`
-  - `VITE_WHATSAPP_LOJA` = `5531975423850`
+  - `VITE_WHATSAPP_LOJA` = `5531999999999`
 
 ## 6. Ativar o GitHub Pages
 
